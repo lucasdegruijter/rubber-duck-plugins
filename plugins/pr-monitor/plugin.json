@@ -2,7 +2,7 @@
   "$schema": "../../schemas/plugin.schema.json",
   "id": "pr-monitor",
   "name": "PR Monitor",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Monitor your GitHub pull requests, CI status, and review requests from the menu bar.",
   "author": "Rubber Duck",
   "homepage": "https://github.com/lucasdegruijter/rubber-duck-plugins/tree/main/plugins/pr-monitor",
@@ -27,9 +27,9 @@
   },
   "sidecars": [
     {
-      "platform": "macos-arm64",
-      "path": "bin/pr-monitor",
-      "sha256": "88a052c34bcff786698644bcbd3fdc92fe97169ab7ee057a6e9497e5ce651a27"
+      "platform": "windows-x64",
+      "path": "bin/pr-monitor.exe",
+      "sha256": "788c7d901ccd7fc361e6ba7421f114cd0d22ef4da8bc6eecbf3efd2fc77e4a78"
     }
   ],
   "permissions": []

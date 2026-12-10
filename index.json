@@ -1,7 +1,7 @@
 {
   "$schema": "./schemas/index.schema.json",
   "indexVersion": 1,
-  "generatedAt": "2026-11-23T10:35:21.811Z",
+  "generatedAt": "2026-12-10T09:21:04.863Z",
   "plugins": [
     {
       "id": "code-tutor",
@@ -14,7 +14,7 @@
         "productivity"
       ],
       "longDescription": "**Code Tutor** is one short rep a day against code that looks right.\n\nAI writes fluent code: good names, clean structure, plausible shape, and no guarantee it is correct. The heuristic every developer built up — code that reads well was probably thought through — stopped holding. This trains the skill that replaced it: deciding whether convincing code actually works.\n\n### Highlights\n\n- **Predict, then check** — the runner refuses to run anything until you have written your answer down. A prediction you never committed to is one you can quietly revise, which teaches nothing.\n- **Calibration, not just score** — you rate your confidence before submitting, and the panel shows how well that tracked reality. 90% accurate and well calibrated is a good reviewer; 90% accurate and overconfident is a dangerous one.\n- **Reading over writing** — most challenges are bug hunts, output predictions, code reviews with deliberate decoys, and break-it exercises. Writing from recall is the part that got cheap.\n- **Hints that cost points** — three tiers, encoded so you cannot absorb one by accident. A hinted finish always beats a skip.\n- **Spaced repetition over concepts** — a missed idea returns days later wearing a different domain and different code, never the same snippet twice.\n- **Progress worth looking at** — accuracy and calibration trends, mastery per category, and badges you cannot grind: passing a concept that beat you earlier, or a perfect rep with no hints.\n\n### Setup\n\nPoint the plugin at a tutor root: a directory holding your challenges and learning state, kept outside your work repositories. Challenges run on Node's built-in test runner with no dependencies and no install step. Grading is a Claude session you start in the challenge folder; it scores strictly, explains generously, and writes the next day's challenge.\n\nYour learning state stays on your machine.",
-      "latest": "0.4.0",
+      "latest": "0.4.1",
       "versions": [
         {
           "version": "0.3.1",
@@ -41,6 +41,19 @@
             "sha256": "dc61da02695bd96270b36d9ee8dd06e6db2272f1df1084eccd0621f9936dc84b",
             "size": 830187
           }
+        },
+        {
+          "version": "0.4.1",
+          "hostApiVersion": 1,
+          "publishedAt": "2026-12-10T09:21:04.832Z",
+          "platforms": [
+            "windows-x64"
+          ],
+          "package": {
+            "url": "https://github.com/lucasdegruijter/rubber-duck-plugins/releases/download/code-tutor-v0.4.1/code-tutor-0.4.1.duckplug",
+            "sha256": "c97320e326e1c86c3c35222169b010c8e6034e5004f116b4c8468791b89311aa",
+            "size": 686802
+          }
         }
       ]
     },
@@ -59,7 +72,7 @@
         "https://raw.githubusercontent.com/lucasdegruijter/rubber-duck-plugins/main/plugins/deeplink-tester/screenshots/sc1.png",
         "https://raw.githubusercontent.com/lucasdegruijter/rubber-duck-plugins/main/plugins/deeplink-tester/screenshots/sc2.png"
       ],
-      "latest": "0.4.0",
+      "latest": "0.4.1",
       "versions": [
         {
           "version": "0.3.0",
@@ -89,6 +102,16 @@
             "url": "https://github.com/lucasdegruijter/rubber-duck-plugins/releases/download/deeplink-tester-v0.4.0/deeplink-tester-0.4.0.duckplug",
             "sha256": "fdf2c4e849be394fad749e8ee7aafb3cfb43a88c8d9384928f630ca26d48740f",
             "size": 1237140
+          }
+        },
+        {
+          "version": "0.4.1",
+          "hostApiVersion": 1,
+          "publishedAt": "2026-12-10T09:21:04.845Z",
+          "package": {
+            "url": "https://github.com/lucasdegruijter/rubber-duck-plugins/releases/download/deeplink-tester-v0.4.1/deeplink-tester-0.4.1.duckplug",
+            "sha256": "15e3f1403864aeba997b2f9d9b93c6fac90d626723133a057c7c0561485139e8",
+            "size": 1233957
           }
         }
       ]
@@ -131,7 +154,7 @@
         "https://raw.githubusercontent.com/lucasdegruijter/rubber-duck-plugins/main/plugins/linak-desk/screenshots/sc1.png",
         "https://raw.githubusercontent.com/lucasdegruijter/rubber-duck-plugins/main/plugins/linak-desk/screenshots/sc2.png"
       ],
-      "latest": "0.4.0",
+      "latest": "0.4.1",
       "versions": [
         {
           "version": "0.1.0",
@@ -185,6 +208,19 @@
             "sha256": "656f33cf12554c53dccc0d54d25ea759aaf38fd3972d5eebe5471376279bd618",
             "size": 1739066
           }
+        },
+        {
+          "version": "0.4.1",
+          "hostApiVersion": 1,
+          "publishedAt": "2026-12-10T09:21:04.848Z",
+          "platforms": [
+            "windows-x64"
+          ],
+          "package": {
+            "url": "https://github.com/lucasdegruijter/rubber-duck-plugins/releases/download/linak-desk-v0.4.1/linak-desk-0.4.1.duckplug",
+            "sha256": "f780b44c6a240e36b94be503ceb1e058d016fbb4240cb9bb7d6c6f424a8242e1",
+            "size": 1638883
+          }
         }
       ]
     },
@@ -201,7 +237,7 @@
       "screenshots": [
         "https://raw.githubusercontent.com/lucasdegruijter/rubber-duck-plugins/main/plugins/meeting-cost/screenshots/sc1.png"
       ],
-      "latest": "0.4.0",
+      "latest": "0.4.1",
       "versions": [
         {
           "version": "0.2.0",
@@ -221,6 +257,16 @@
             "url": "https://github.com/lucasdegruijter/rubber-duck-plugins/releases/download/meeting-cost-v0.4.0/meeting-cost-0.4.0.duckplug",
             "sha256": "ab919078b7fc4144b3f028c9810d476a752e874d343423eaa5fdd70b02d5d8e9",
             "size": 1234624
+          }
+        },
+        {
+          "version": "0.4.1",
+          "hostApiVersion": 1,
+          "publishedAt": "2026-12-10T09:21:04.852Z",
+          "package": {
+            "url": "https://github.com/lucasdegruijter/rubber-duck-plugins/releases/download/meeting-cost-v0.4.1/meeting-cost-0.4.1.duckplug",
+            "sha256": "d801c549790c778c7914d903502c7475402589e012aeb8f2180eddbc6fbc5092",
+            "size": 1233157
           }
         }
       ]
@@ -242,7 +288,7 @@
         "https://raw.githubusercontent.com/lucasdegruijter/rubber-duck-plugins/main/plugins/pr-monitor/screenshots/sc3.png",
         "https://raw.githubusercontent.com/lucasdegruijter/rubber-duck-plugins/main/plugins/pr-monitor/screenshots/sc4.png"
       ],
-      "latest": "0.4.0",
+      "latest": "0.4.1",
       "versions": [
         {
           "version": "0.1.0",
@@ -310,6 +356,45 @@
             "url": "https://github.com/lucasdegruijter/rubber-duck-plugins/releases/download/pr-monitor-v0.4.0/pr-monitor-0.4.0.duckplug",
             "sha256": "865e540504829cf6ce4c46180d84ecefd62a0558c2c0f4b0599b6f7a27495668",
             "size": 3296530
+          }
+        },
+        {
+          "version": "0.4.1",
+          "hostApiVersion": 1,
+          "publishedAt": "2026-12-10T09:21:04.856Z",
+          "platforms": [
+            "windows-x64"
+          ],
+          "package": {
+            "url": "https://github.com/lucasdegruijter/rubber-duck-plugins/releases/download/pr-monitor-v0.4.1/pr-monitor-0.4.1.duckplug",
+            "sha256": "7e71139b54f37bc18ded86fad42d537406172cc2882c9bf50eea7f7138d8eeb6",
+            "size": 3228628
+          }
+        }
+      ]
+    },
+    {
+      "id": "wake",
+      "name": "Wake",
+      "description": "A living index of your work: local git and GitHub activity drawn as ribbons, ready to become the weekly update.",
+      "author": "Rubber Duck",
+      "homepage": "https://github.com/lucasdegruijter/rubber-duck-plugins/tree/main/plugins/wake",
+      "categories": [
+        "productivity"
+      ],
+      "latest": "0.4.1",
+      "versions": [
+        {
+          "version": "0.4.1",
+          "hostApiVersion": 1,
+          "publishedAt": "2026-12-10T09:21:04.862Z",
+          "platforms": [
+            "windows-x64"
+          ],
+          "package": {
+            "url": "https://github.com/lucasdegruijter/rubber-duck-plugins/releases/download/wake-v0.4.1/wake-0.4.1.duckplug",
+            "sha256": "2f18b96df9461e6526368861069555469a79f81224c5d2e60b7dd1e0b3598f3d",
+            "size": 2553842
           }
         }
       ]

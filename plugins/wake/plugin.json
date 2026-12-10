@@ -1,0 +1,43 @@
+{
+  "$schema": "../../schemas/plugin.schema.json",
+  "id": "wake",
+  "name": "Wake",
+  "version": "0.4.1",
+  "description": "A living index of your work: local git and GitHub activity drawn as ribbons, ready to become the weekly update.",
+  "author": "Rubber Duck",
+  "homepage": "https://github.com/lucasdegruijter/rubber-duck-plugins/tree/main/plugins/wake",
+  "categories": [
+    "productivity"
+  ],
+  "hostApiVersion": 1,
+  "ui": {
+    "entry": "ui/index.html",
+    "window": {
+      "mode": "panel",
+      "width": 1280,
+      "height": 840,
+      "minWidth": 1040,
+      "minHeight": 680,
+      "resizable": true,
+      "alwaysOnTop": false,
+      "decorations": true,
+      "transparent": false,
+      "titleBarStyle": "overlay",
+      "hiddenTitle": true
+    }
+  },
+  "actions": [
+    {
+      "id": "quick_capture",
+      "label": "Quick capture"
+    }
+  ],
+  "sidecars": [
+    {
+      "platform": "windows-x64",
+      "path": "bin/wake.exe",
+      "sha256": "2121720a262d28c03ee99268a54ce8180adfc935c439b5c81027c7980dff847e"
+    }
+  ],
+  "permissions": []
+}
